@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>📚 My Library</h2>
+        <button>🏠 Home</button>
+        <button>📖 Books</button>
+        <button>👥 Members</button>
+        <button>📤 Issue / Return</button>
+        <p>Read More, Grow More 💜</p>
+    </aside>
+
+    <main class="main">
+
+        <header>
+            <h1>Library Management System</h1>
+            <p>Welcome to the Library!</p>
+        </header>
+
+        <section class="stats">
+            
+            <div class="stat-card">
+                📚
+                <h3>Total Books</h3>
+                <p id="totalBooks">100</p>
+            </div>
+
+            <div class="stat-card">
+                👥
+                <h3>Members</h3>
+                <p id="totalMembers">50</p>
+            </div>
+
+            <div class="stat-card">
+                📖
+                <h3>Books Issued</h3>
+                <p id="issuedBooks">25</p>
+            </div>
+
+            <div class="stat-card">
+                📗
+                <h3>Available Books</h3>
+                <p id="availableBooks">75</p>
+            </div>
+
+        </section>
+
+        <h2>Available Books</h2>
+
+        
+        <section class="books">
+
+        <div class="book-card" data-book="Harry Potter">
+            <img class="book-image"
+            src="https://covers.openlibrary.org/b/isbn/9780747532699-M.jpg"
+            alt="Harry Potter book cover">
+            <h3>Harry Potter</h3>
+            <p>J.K. Rowling</p>
+        </div>
+
+        <div class="book-card" data-book="Atomic Habits">
+            <img class="book-image"
+            src="https://covers.openlibrary.org/b/isbn/9780735211292-M.jpg"
+            alt="Atomic Habits book cover">
+            <h3>Atomic Habits</h3>
+            <p>James Clear</p>
+        </div>
+
+        <div class="book-card" data-book="The Alchemist">
+            <img class="book-image"
+            src="https://covers.openlibrary.org/b/isbn/9780062315007-M.jpg"
+            alt="The Alchemist book cover">
+            <h3>The Alchemist</h3>
+            <p>Paulo Coelho</p>
+            </div>
+
+        </section>
+
+
+        <section class="management">
+            <div class="panel">
+                <h2>Library Members</h2>
+
+                    <p>👩 Sara Ahmed — ID: 001</p>
+                    <p>👩 Ayesha Khan — ID: 002</p>
+                    <p>👨 Ali Hassan — ID: 003</p>
+                    <p>👩 Fatima Noor — ID: 004</p>
+            </div>
+
+
+            <div class="panel">
+                <h2>Issue / Return Book</h2>
+                <input type="text" id="member" placeholder="Member Name">
+                <input type="text" id="book" placeholder="Book Name">
+                <button onclick="issueBook()">Issue Book</button>
+                <button onclick="returnBook()">Return Book</button>
+                <p id="message"></p>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

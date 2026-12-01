@@ -1,0 +1,269 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f0f8;
+    color: #352b40;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 230px;
+    background: #382448;
+    color: white;
+    padding: 25px 18px;
+}
+
+.sidebar h2 {
+    margin-bottom: 35px;
+}
+
+.sidebar button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    background: transparent;
+    color: white;
+    border: none;
+    text-align: left;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.sidebar button:hover {
+    background: #755b87;
+}
+
+.sidebar p {
+    margin-top: 60px;
+    color: #d8c5e8;
+    font-size: 13px;
+}
+
+.main {
+    flex: 1;
+    padding: 35px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #49305e;
+    margin-bottom: 8px;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    flex: 1;
+    color: #75528b;
+    box-shadow: 0 3px 12px #ddd3e5;
+}
+
+.stat-card h3 {
+    margin: 12px 0;
+    color: #49305e;
+}
+
+.stat-card p {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.main > h2 {
+    margin-bottom: 20px;
+    color: #49305e;
+}
+
+.books {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.book-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    width: 180px;
+    text-align: center;
+    box-shadow: 0 3px 12px #ddd3e5;
+}
+
+.cover {
+    height: 150px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.cover1 {
+    background: #624276;
+}
+
+.cover2 {
+    background: #a58a73;
+}
+
+.cover3 {
+    background: #697e91;
+}
+
+.book-card p {
+    color: #81758a;
+    margin-top: 7px;
+    font-size: 13px;
+}
+
+.management {
+    display: flex;
+    gap: 20px;
+}
+
+.panel {
+    flex: 1;
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd3e5;
+}
+
+.panel h2 {
+    color: #49305e;
+    margin-bottom: 18px;
+}
+
+.panel p {
+    margin: 12px 0;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 12px;
+    border: 1px solid #d6c7e0;
+    border-radius: 7px;
+}
+
+.panel button {
+    padding: 10px 15px;
+    margin: 5px 3px;
+    background: #624276;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.panel button:hover {
+    background: #49305e;
+}
+
+/* Beautiful welcome banner */
+header {
+    background: linear-gradient(120deg, #e5d7ef, #f8eff5);
+    padding: 28px;
+    border-radius: 15px;
+    border-left: 6px solid #624276;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+/* Beautiful book covers */
+.cover1 {
+    background: linear-gradient(145deg, #302044, #79528d);
+    border: 5px solid #e6d8ee;
+}
+
+.cover2 {
+    background: linear-gradient(145deg, #b69a7b, #66513e);
+    border: 5px solid #eee1d0;
+}
+
+.cover3 {
+    background: linear-gradient(145deg, #d18b55, #713c32);
+    border: 5px solid #f3dfce;
+}
+
+.book-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.book-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px #cbb9d9;
+}
+
+.stat-card, .panel {
+    border: 1px solid #eadff0;
+}
+
+.sidebar button {
+    transition: background 0.2s;
+}
+
+/* Smooth and clean sections */
+.main {
+    transition: all 0.3s ease;
+}
+
+.management .panel {
+    min-height: 180px;
+}
+
+#message {
+    color: #624276;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.book-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    background: #f4eef8;
+}
+
+.book-card {
+    width: 200px;
+    padding: 15px;
+    background: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px #ddd3e5;
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
